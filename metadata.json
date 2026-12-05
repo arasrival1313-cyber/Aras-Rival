@@ -1,0 +1,6 @@
+{
+  "name": "Aras AI & Aras Code",
+  "description": "Unified multimodal AI workspace for deep thinking, image, video, voice, music, smart web search, software engineering, motion graphics, and Adobe Premiere Pro export.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

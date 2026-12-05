@@ -1,0 +1,1120 @@
+{
+  "version": 2,
+  "lastSyncAt": "2026-11-28T09:52:23.095Z",
+  "nextSyncAt": "2026-11-29T09:52:23.312Z",
+  "syncDurationMs": 219,
+  "models": [
+    {
+      "id": "gemini-3.1-pro-preview",
+      "name": "gemini-3.1-pro-preview",
+      "provider": "google",
+      "providerLabel": "Google",
+      "workspaces": [
+        "chat",
+        "code",
+        "search"
+      ],
+      "supportsThinking": false,
+      "supportsWebSearch": true,
+      "supportsVision": true,
+      "isNew": true,
+      "isLatestAlias": true,
+      "description": "Auto-discovered Google model",
+      "addedAt": "2026-11-28T09:52:23.095Z"
+    },
+    {
+      "id": "gemini-3.1-pro-preview-customtools",
+      "name": "gemini-3.1-pro-preview-customtools",
+      "provider": "google",
+      "providerLabel": "Google",
+      "workspaces": [
+        "chat",
+        "code",
+        "search"
+      ],
+      "supportsThinking": false,
+      "supportsWebSearch": true,
+      "supportsVision": true,
+      "isNew": true,
+      "isLatestAlias": true,
+      "description": "Auto-discovered Google model",
+      "addedAt": "2026-11-28T09:52:23.095Z"
+    },
+    {
+      "id": "gemini-3.1-flash-lite-preview",
+      "name": "gemini-3.1-flash-lite-preview",
+      "provider": "google",
+      "providerLabel": "Google",
+      "workspaces": [
+        "chat",
+        "code",
+        "search"
+      ],
+      "supportsThinking": false,
+      "supportsWebSearch": true,
+      "supportsVision": true,
+      "isNew": true,
+      "isLatestAlias": true,
+      "description": "Auto-discovered Google model",
+      "addedAt": "2026-11-28T09:52:23.095Z"
+    },
+    {
+      "id": "gemini-3.1-flash-lite",
+      "name": "gemini-3.1-flash-lite",
+      "provider": "google",
+      "providerLabel": "Google",
+      "workspaces": [
+        "chat",
+        "code",
+        "search"
+      ],
+      "supportsThinking": false,
+      "supportsWebSearch": true,
+      "supportsVision": true,
+      "isNew": true,
+      "isLatestAlias": true,
+      "description": "Auto-discovered Google model",
+      "addedAt": "2026-11-28T09:52:23.095Z"
+    },
+    {
+      "id": "gemini-3.1-flash-image-preview",
+      "name": "gemini-3.1-flash-image-preview",
+      "provider": "google",
+      "providerLabel": "Google",
+      "workspaces": [
+        "image"
+      ],
+      "supportsThinking": false,
+      "supportsWebSearch": false,
+      "supportsVision": true,
+      "isNew": true,
+      "isLatestAlias": true,
+      "description": "Auto-discovered Google model",
+      "addedAt": "2026-11-28T09:52:23.095Z"
+    },
+    {
+      "id": "gemini-3.1-flash-image",
+      "name": "gemini-3.1-flash-image",
+      "provider": "google",
+      "providerLabel": "Google",
+      "workspaces": [
+        "image"
+      ],
+      "supportsThinking": false,
+      "supportsWebSearch": false,
+      "supportsVision": true,
+      "isNew": true,
+      "isLatestAlias": true,
+      "description": "Auto-discovered Google model",
+      "addedAt": "2026-11-28T09:52:23.095Z"
+    },
+    {
+      "id": "gemini-3.1-flash-lite-image",
+      "name": "gemini-3.1-flash-lite-image",
+      "provider": "google",
+      "providerLabel": "Google",
+      "workspaces": [
+        "image"
+      ],
+      "supportsThinking": false,
+      "supportsWebSearch": false,
+      "supportsVision": true,
+      "isNew": true,
+      "isLatestAlias": true,
+      "description": "Auto-discovered Google model",
+      "addedAt": "2026-11-28T09:52:23.095Z"
+    },
+    {
+      "id": "gemini-3.5-flash",
+      "name": "gemini-3.5-flash",
+      "provider": "google",
+      "providerLabel": "Google",
+      "workspaces": [
+        "chat",
+        "code",
+        "search"
+      ],
+      "supportsThinking": false,
+      "supportsWebSearch": true,
+      "supportsVision": true,
+      "isNew": true,
+      "isLatestAlias": true,
+      "description": "Auto-discovered Google model",
+      "addedAt": "2026-11-28T09:52:23.095Z"
+    },
+    {
+      "id": "gemini-3.5-flash-lite",
+      "name": "gemini-3.5-flash-lite",
+      "provider": "google",
+      "providerLabel": "Google",
+      "workspaces": [
+        "chat",
+        "code",
+        "search"
+      ],
+      "supportsThinking": false,
+      "supportsWebSearch": true,
+      "supportsVision": true,
+      "isNew": true,
+      "isLatestAlias": true,
+      "description": "Auto-discovered Google model",
+      "addedAt": "2026-11-28T09:52:23.095Z"
+    },
+    {
+      "id": "gemini-3.6-flash",
+      "name": "gemini-3.6-flash",
+      "provider": "google",
+      "providerLabel": "Google",
+      "workspaces": [
+        "chat",
+        "code",
+        "search"
+      ],
+      "supportsThinking": false,
+      "supportsWebSearch": true,
+      "supportsVision": true,
+      "isNew": true,
+      "isLatestAlias": true,
+      "description": "Auto-discovered Google model",
+      "addedAt": "2026-11-28T09:52:23.095Z"
+    },
+    {
+      "id": "gemini-3.7-flash",
+      "name": "gemini-3.7-flash",
+      "provider": "google",
+      "providerLabel": "Google",
+      "workspaces": [
+        "chat",
+        "code",
+        "search"
+      ],
+      "supportsThinking": false,
+      "supportsWebSearch": true,
+      "supportsVision": true,
+      "isNew": true,
+      "isLatestAlias": true,
+      "description": "Auto-discovered Google model",
+      "addedAt": "2026-11-28T09:52:23.095Z"
+    },
+    {
+      "id": "gemini-3.8-flash",
+      "name": "gemini-3.8-flash",
+      "provider": "google",
+      "providerLabel": "Google",
+      "workspaces": [
+        "chat",
+        "code",
+        "search"
+      ],
+      "supportsThinking": false,
+      "supportsWebSearch": true,
+      "supportsVision": true,
+      "isNew": true,
+      "isLatestAlias": true,
+      "description": "Auto-discovered Google model",
+      "addedAt": "2026-11-28T09:52:23.095Z"
+    },
+    {
+      "id": "lyria-3-clip-preview",
+      "name": "lyria-3-clip-preview",
+      "provider": "google",
+      "providerLabel": "Google",
+      "workspaces": [
+        "music"
+      ],
+      "supportsThinking": false,
+      "supportsWebSearch": false,
+      "supportsVision": false,
+      "isNew": true,
+      "isLatestAlias": true,
+      "description": "Auto-discovered Google model",
+      "addedAt": "2026-11-28T09:52:23.095Z"
+    },
+    {
+      "id": "lyria-3-pro-preview",
+      "name": "lyria-3-pro-preview",
+      "provider": "google",
+      "providerLabel": "Google",
+      "workspaces": [
+        "music"
+      ],
+      "supportsThinking": false,
+      "supportsWebSearch": false,
+      "supportsVision": false,
+      "isNew": true,
+      "isLatestAlias": true,
+      "description": "Auto-discovered Google model",
+      "addedAt": "2026-11-28T09:52:23.095Z"
+    },
+    {
+      "id": "gemini-3.1-flash-tts-preview",
+      "name": "gemini-3.1-flash-tts-preview",
+      "provider": "google",
+      "providerLabel": "Google",
+      "workspaces": [
+        "voice"
+      ],
+      "supportsThinking": false,
+      "supportsWebSearch": false,
+      "supportsVision": true,
+      "isNew": true,
+      "isLatestAlias": true,
+      "description": "Auto-discovered Google model",
+      "addedAt": "2026-11-28T09:52:23.095Z"
+    },
+    {
+      "id": "gemini-3.5-transcribe-live",
+      "name": "gemini-3.5-transcribe-live",
+      "provider": "google",
+      "providerLabel": "Google",
+      "workspaces": [
+        "voice"
+      ],
+      "supportsThinking": false,
+      "supportsWebSearch": false,
+      "supportsVision": true,
+      "isNew": true,
+      "isLatestAlias": true,
+      "description": "Auto-discovered Google model",
+      "addedAt": "2026-11-28T09:52:23.095Z"
+    },
+    {
+      "id": "gemini-3.1-flash-live-preview",
+      "name": "gemini-3.1-flash-live-preview",
+      "provider": "google",
+      "providerLabel": "Google",
+      "workspaces": [
+        "chat",
+        "code",
+        "search"
+      ],
+      "supportsThinking": false,
+      "supportsWebSearch": true,
+      "supportsVision": true,
+      "isNew": true,
+      "isLatestAlias": true,
+      "description": "Auto-discovered Google model",
+      "addedAt": "2026-11-28T09:52:23.095Z"
+    },
+    {
+      "id": "gemini-3.8-live",
+      "name": "gemini-3.8-live",
+      "provider": "google",
+      "providerLabel": "Google",
+      "workspaces": [
+        "chat",
+        "code",
+        "search"
+      ],
+      "supportsThinking": false,
+      "supportsWebSearch": true,
+      "supportsVision": true,
+      "isNew": true,
+      "isLatestAlias": true,
+      "description": "Auto-discovered Google model",
+      "addedAt": "2026-11-28T09:52:23.095Z"
+    },
+    {
+      "id": "gemini-3.8-live-extended-thinking",
+      "name": "gemini-3.8-live-extended-thinking",
+      "provider": "google",
+      "providerLabel": "Google",
+      "workspaces": [
+        "chat",
+        "code",
+        "search"
+      ],
+      "supportsThinking": true,
+      "supportsWebSearch": true,
+      "supportsVision": true,
+      "isNew": true,
+      "isLatestAlias": true,
+      "description": "Auto-discovered Google model",
+      "addedAt": "2026-11-28T09:52:23.095Z"
+    },
+    {
+      "id": "genie-4",
+      "name": "genie-4",
+      "provider": "google",
+      "providerLabel": "Google",
+      "workspaces": [
+        "chat",
+        "code",
+        "search"
+      ],
+      "supportsThinking": false,
+      "supportsWebSearch": true,
+      "supportsVision": false,
+      "isNew": true,
+      "isLatestAlias": true,
+      "description": "Auto-discovered Google model",
+      "addedAt": "2026-11-28T09:52:23.095Z"
+    },
+    {
+      "id": "gemini-3.5-live-translate-preview",
+      "name": "gemini-3.5-live-translate-preview",
+      "provider": "google",
+      "providerLabel": "Google",
+      "workspaces": [
+        "chat",
+        "code",
+        "search"
+      ],
+      "supportsThinking": false,
+      "supportsWebSearch": true,
+      "supportsVision": true,
+      "isNew": true,
+      "isLatestAlias": true,
+      "description": "Auto-discovered Google model",
+      "addedAt": "2026-11-28T09:52:23.095Z"
+    },
+    {
+      "id": "lyria-realtime-exp",
+      "name": "lyria-realtime-exp",
+      "provider": "google",
+      "providerLabel": "Google",
+      "workspaces": [
+        "voice"
+      ],
+      "supportsThinking": false,
+      "supportsWebSearch": false,
+      "supportsVision": false,
+      "isNew": true,
+      "isLatestAlias": true,
+      "description": "Auto-discovered Google model",
+      "addedAt": "2026-11-28T09:52:23.095Z"
+    },
+    {
+      "id": "gemini-4-neon",
+      "name": "Gemini 4 Neon",
+      "provider": "google",
+      "providerLabel": "Google",
+      "workspaces": [
+        "chat",
+        "search",
+        "code"
+      ],
+      "supportsThinking": true,
+      "supportsWebSearch": true,
+      "supportsVision": true,
+      "supportsAudioIn": true,
+      "isNew": true,
+      "isLatestAlias": true,
+      "maxContext": "2M",
+      "description": "Flagship multimodal reasoning, search grounding, and Aras Code engineering",
+      "addedAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "gemini-4-hydrogen",
+      "name": "Gemini 4 Hydrogen",
+      "provider": "google",
+      "providerLabel": "Google",
+      "workspaces": [
+        "chat",
+        "search",
+        "code"
+      ],
+      "supportsThinking": true,
+      "supportsWebSearch": true,
+      "supportsVision": true,
+      "supportsAudioIn": true,
+      "isNew": true,
+      "maxContext": "1M",
+      "description": "Ultra-fast frontier reasoning and real-time code synthesis",
+      "addedAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "gemini-4-argon",
+      "name": "Gemini 4 Argon",
+      "provider": "google",
+      "providerLabel": "Google",
+      "workspaces": [
+        "chat",
+        "code"
+      ],
+      "supportsThinking": true,
+      "supportsVision": true,
+      "maxContext": "1M",
+      "description": "Balanced efficiency with structured deep thinking",
+      "addedAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "gemini-4-carbon",
+      "name": "Gemini 4 Carbon",
+      "provider": "google",
+      "providerLabel": "Google",
+      "workspaces": [
+        "chat",
+        "code"
+      ],
+      "supportsThinking": true,
+      "supportsVision": true,
+      "isNew": true,
+      "maxContext": "2M",
+      "description": "Maximum depth reasoning for architecture, math, and root-cause debugging",
+      "addedAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "gpt-6.2-astra",
+      "name": "GPT-6.2 Astra",
+      "provider": "openai",
+      "providerLabel": "OpenAI",
+      "workspaces": [
+        "chat",
+        "search",
+        "code"
+      ],
+      "supportsThinking": true,
+      "supportsWebSearch": true,
+      "supportsVision": true,
+      "isNew": true,
+      "isLatestAlias": true,
+      "maxContext": "1M",
+      "description": "OpenAI flagship reasoning, web search, and full-stack software synthesis",
+      "addedAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "gpt-6.2-sol",
+      "name": "GPT-6.2 Sol",
+      "provider": "openai",
+      "providerLabel": "OpenAI",
+      "workspaces": [
+        "chat",
+        "code"
+      ],
+      "supportsThinking": true,
+      "supportsVision": true,
+      "maxContext": "512K",
+      "description": "High-speed interactive coding and conversational model",
+      "addedAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "claude-opus-5-5",
+      "name": "Claude Opus 5.5",
+      "provider": "anthropic",
+      "providerLabel": "Anthropic",
+      "workspaces": [
+        "chat",
+        "code"
+      ],
+      "supportsThinking": true,
+      "supportsVision": true,
+      "isNew": true,
+      "isLatestAlias": true,
+      "maxContext": "1M",
+      "description": "Anthropic flagship for deep architecture, ExtendScript JSX, and motion engineering",
+      "addedAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "claude-sonnet-5-5",
+      "name": "Claude Sonnet 5.5",
+      "provider": "anthropic",
+      "providerLabel": "Anthropic",
+      "workspaces": [
+        "chat",
+        "search",
+        "code"
+      ],
+      "supportsThinking": true,
+      "supportsWebSearch": true,
+      "supportsVision": true,
+      "isNew": true,
+      "maxContext": "1M",
+      "description": "Fast, precise engineering and web-grounded research model",
+      "addedAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "claude-fable-5-1",
+      "name": "Claude Fable 5.1",
+      "provider": "anthropic",
+      "providerLabel": "Anthropic",
+      "workspaces": [
+        "chat"
+      ],
+      "supportsThinking": true,
+      "maxContext": "512K",
+      "description": "Creative prose, narrative scripts, and bilingual editorial refinement",
+      "addedAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "grok-4.7",
+      "name": "Grok 4.7",
+      "provider": "xai",
+      "providerLabel": "xAI",
+      "workspaces": [
+        "chat",
+        "search",
+        "code"
+      ],
+      "supportsThinking": true,
+      "supportsWebSearch": true,
+      "supportsVision": true,
+      "isNew": true,
+      "isLatestAlias": true,
+      "maxContext": "2M",
+      "description": "Real-time live web & social synthesis with sharp reasoning",
+      "addedAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "grok-4.20-beta-reasoning",
+      "name": "Grok 4.20 Beta Reasoning",
+      "provider": "xai",
+      "providerLabel": "xAI",
+      "workspaces": [
+        "chat",
+        "code"
+      ],
+      "supportsThinking": true,
+      "isNew": true,
+      "maxContext": "2M",
+      "description": "Extended chain-of-thought reasoning engine from xAI",
+      "addedAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "deepseek-flash",
+      "name": "DeepSeek V4.1 Flash",
+      "provider": "deepseek",
+      "providerLabel": "DeepSeek",
+      "workspaces": [
+        "chat",
+        "search",
+        "code"
+      ],
+      "supportsThinking": true,
+      "supportsWebSearch": true,
+      "isNew": true,
+      "isLatestAlias": true,
+      "maxContext": "256K",
+      "description": "DeepSeek V4.1 Flash with native thinking mode and deepseek_web_search",
+      "addedAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "deepseek-v4-pro",
+      "name": "DeepSeek V4 Pro",
+      "provider": "deepseek",
+      "providerLabel": "DeepSeek",
+      "workspaces": [
+        "chat",
+        "code"
+      ],
+      "supportsThinking": true,
+      "maxContext": "256K",
+      "description": "Heavyweight DeepSeek coding and formal reasoning model",
+      "addedAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "sonar-pro",
+      "name": "Perplexity Sonar Pro",
+      "provider": "perplexity",
+      "providerLabel": "Perplexity",
+      "workspaces": [
+        "search"
+      ],
+      "supportsWebSearch": true,
+      "isLatestAlias": true,
+      "maxContext": "200K",
+      "description": "Real-time cited web intelligence and multi-hop research",
+      "addedAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "gemini-nano-banana-2.1",
+      "name": "Nano Banana 2.1",
+      "provider": "google",
+      "providerLabel": "Google",
+      "workspaces": [
+        "image"
+      ],
+      "supportsVision": true,
+      "supportsWebSearch": true,
+      "isNew": true,
+      "isLatestAlias": true,
+      "description": "4K photorealistic generation, image editing, and Google Image Search grounding",
+      "addedAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "gemini-3-pro-image",
+      "name": "Nano Banana Pro",
+      "provider": "google",
+      "providerLabel": "Google",
+      "workspaces": [
+        "image"
+      ],
+      "supportsVision": true,
+      "supportsWebSearch": true,
+      "description": "Studio-grade 4K typography, brand identity, and multi-subject compositions",
+      "addedAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "gpt-image-2.5-sunburst",
+      "name": "GPT-Image 2.5 Sunburst",
+      "provider": "openai",
+      "providerLabel": "OpenAI",
+      "workspaces": [
+        "image"
+      ],
+      "supportsVision": true,
+      "isNew": true,
+      "isLatestAlias": true,
+      "description": "High-fidelity image generation and semantic multi-turn editing",
+      "addedAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "gpt-image-2.5-flare",
+      "name": "GPT-Image 2.5 Flare",
+      "provider": "openai",
+      "providerLabel": "OpenAI",
+      "workspaces": [
+        "image"
+      ],
+      "supportsVision": true,
+      "description": "Fast artistic concept renders and rapid visual iteration",
+      "addedAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "flux-pro-1.1-ultra",
+      "name": "Flux Pro 1.1 Ultra",
+      "provider": "bfl",
+      "providerLabel": "Black Forest Labs",
+      "workspaces": [
+        "image"
+      ],
+      "isLatestAlias": true,
+      "description": "Raw photorealism up to 4MP with natural lighting fidelity",
+      "addedAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "ideogram-v3",
+      "name": "Ideogram v3",
+      "provider": "ideogram",
+      "providerLabel": "Ideogram",
+      "workspaces": [
+        "image"
+      ],
+      "isNew": true,
+      "description": "Precision graphic design, posters, and embedded typography",
+      "addedAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "midjourney-v7",
+      "name": "Midjourney v7",
+      "provider": "midjourney",
+      "providerLabel": "Midjourney",
+      "workspaces": [
+        "image"
+      ],
+      "isNew": true,
+      "description": "Editorial art direction and cinematic visual storytelling",
+      "addedAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "veo-3.1",
+      "name": "Veo 3.1 / Gemini Omni",
+      "provider": "google",
+      "providerLabel": "Google",
+      "workspaces": [
+        "video"
+      ],
+      "supportsVision": true,
+      "isNew": true,
+      "isLatestAlias": true,
+      "description": "4K cinematic video generation, image-to-video, and video extension",
+      "addedAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "seedance-2.5",
+      "name": "Seedance 2.5",
+      "provider": "bytedance",
+      "providerLabel": "ByteDance Seedance",
+      "workspaces": [
+        "video"
+      ],
+      "supportsVision": true,
+      "isNew": true,
+      "isLatestAlias": true,
+      "description": "Fluid physics, multi-shot camera choreography, and 1080p motion",
+      "addedAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "seedance-2.0",
+      "name": "Seedance 2.0",
+      "provider": "bytedance",
+      "providerLabel": "ByteDance Seedance",
+      "workspaces": [
+        "video"
+      ],
+      "supportsVision": true,
+      "description": "Fast high-coherence narrative video synthesis",
+      "addedAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "kling-3.0",
+      "name": "Kling 3.0 Pro",
+      "provider": "kling",
+      "providerLabel": "Kling AI",
+      "workspaces": [
+        "video"
+      ],
+      "supportsVision": true,
+      "isNew": true,
+      "isLatestAlias": true,
+      "description": "Photorealistic character motion and cinematic lighting",
+      "addedAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "sora-2",
+      "name": "Sora 2",
+      "provider": "openai",
+      "providerLabel": "OpenAI",
+      "workspaces": [
+        "video"
+      ],
+      "supportsVision": true,
+      "isNew": true,
+      "isLatestAlias": true,
+      "description": "World-consistent video synthesis with synchronized audio",
+      "addedAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "grok-imagine-video-1.5-preview",
+      "name": "Grok Imagine Video 1.5",
+      "provider": "xai",
+      "providerLabel": "xAI",
+      "workspaces": [
+        "video"
+      ],
+      "supportsVision": true,
+      "isNew": true,
+      "description": "Expressive generative video from xAI",
+      "addedAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "gen4_turbo",
+      "name": "Runway Gen-4 Turbo",
+      "provider": "runway",
+      "providerLabel": "Runway",
+      "workspaces": [
+        "video"
+      ],
+      "supportsVision": true,
+      "isLatestAlias": true,
+      "description": "Director-grade camera control and image-to-video generation",
+      "addedAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "gemini-3.8-flash-tts",
+      "name": "Gemini 3.8 Flash TTS",
+      "provider": "google",
+      "providerLabel": "Google",
+      "workspaces": [
+        "voice"
+      ],
+      "supportsAudioIn": true,
+      "isNew": true,
+      "isLatestAlias": true,
+      "description": "Voice design, multi-speaker screenplay dialogue, and natural vocal bursts",
+      "addedAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "gemini-3.8-flash-lite-tts",
+      "name": "Gemini 3.8 Flash Lite TTS",
+      "provider": "google",
+      "providerLabel": "Google",
+      "workspaces": [
+        "voice"
+      ],
+      "description": "Low-latency multilingual narration and dubbing",
+      "addedAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "gemini-3.5-transcribe",
+      "name": "Gemini 3.5 Transcribe",
+      "provider": "google",
+      "providerLabel": "Google",
+      "workspaces": [
+        "voice"
+      ],
+      "supportsAudioIn": true,
+      "description": "High-accuracy multilingual speech-to-text transcription",
+      "addedAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "grok-voice-2.0",
+      "name": "Grok Voice 2.0",
+      "provider": "xai",
+      "providerLabel": "xAI",
+      "workspaces": [
+        "voice"
+      ],
+      "isNew": true,
+      "isLatestAlias": true,
+      "description": "Expressive real-time conversational voice synthesis",
+      "addedAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "gpt-4o-mini-tts",
+      "name": "OpenAI Realtime / TTS",
+      "provider": "openai",
+      "providerLabel": "OpenAI",
+      "workspaces": [
+        "voice"
+      ],
+      "isLatestAlias": true,
+      "description": "Steerable expressive speech synthesis and Whisper transcription",
+      "addedAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "eleven_v3",
+      "name": "ElevenLabs Multilingual v3",
+      "provider": "elevenlabs",
+      "providerLabel": "ElevenLabs",
+      "workspaces": [
+        "voice"
+      ],
+      "isNew": true,
+      "isLatestAlias": true,
+      "description": "Emotional studio voice acting across 30+ languages including Persian",
+      "addedAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "sonic-2",
+      "name": "Cartesia Sonic 2",
+      "provider": "cartesia",
+      "providerLabel": "Cartesia",
+      "workspaces": [
+        "voice"
+      ],
+      "isLatestAlias": true,
+      "description": "Ultra-low-latency streaming voice synthesis",
+      "addedAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "lyria-3.5",
+      "name": "Google Lyria 3.5",
+      "provider": "google",
+      "providerLabel": "Google",
+      "workspaces": [
+        "music"
+      ],
+      "supportsVision": true,
+      "isNew": true,
+      "isLatestAlias": true,
+      "description": "Full-length stereo music and lyric synthesis with image inspiration",
+      "addedAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "lyria-realtime",
+      "name": "Google Lyria Realtime",
+      "provider": "google",
+      "providerLabel": "Google",
+      "workspaces": [
+        "music"
+      ],
+      "isNew": true,
+      "description": "30-second high-speed studio clips and cinematic stems",
+      "addedAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "suno-v4.5",
+      "name": "Suno v4.5",
+      "provider": "suno",
+      "providerLabel": "Suno",
+      "workspaces": [
+        "music"
+      ],
+      "isNew": true,
+      "isLatestAlias": true,
+      "description": "Full vocal songs with custom lyrics and arrangement",
+      "addedAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "udio-v2",
+      "name": "Udio v2",
+      "provider": "udio",
+      "providerLabel": "Udio",
+      "workspaces": [
+        "music"
+      ],
+      "isLatestAlias": true,
+      "description": "High-fidelity multi-genre studio tracks",
+      "addedAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "elevenlabs-music",
+      "name": "ElevenLabs Music",
+      "provider": "elevenlabs",
+      "providerLabel": "ElevenLabs",
+      "workspaces": [
+        "music"
+      ],
+      "isNew": true,
+      "description": "Royalty-free soundtracks and vocal-sync scores",
+      "addedAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "stable-audio-2.0",
+      "name": "Stable Audio 2.0",
+      "provider": "stability",
+      "providerLabel": "Stability AI",
+      "workspaces": [
+        "music"
+      ],
+      "description": "Ambient sound design, stems, and SFX synthesis",
+      "addedAt": "2026-11-28T00:00:00.000Z"
+    }
+  ],
+  "providerStatuses": [
+    {
+      "provider": "google",
+      "label": "Google Gemini / Veo / Lyria",
+      "envVar": "GEMINI_API_KEY",
+      "configured": true,
+      "status": "updated",
+      "discoveredCount": 31,
+      "addedCount": 22
+    },
+    {
+      "provider": "openai",
+      "label": "OpenAI GPT / Sora / Image",
+      "envVar": "OPENAI_API_KEY",
+      "configured": false,
+      "status": "skipped_no_key",
+      "discoveredCount": 0,
+      "addedCount": 0
+    },
+    {
+      "provider": "anthropic",
+      "label": "Anthropic Claude",
+      "envVar": "ANTHROPIC_API_KEY",
+      "configured": false,
+      "status": "skipped_no_key",
+      "discoveredCount": 0,
+      "addedCount": 0
+    },
+    {
+      "provider": "xai",
+      "label": "xAI Grok",
+      "envVar": "XAI_API_KEY",
+      "configured": false,
+      "status": "skipped_no_key",
+      "discoveredCount": 0,
+      "addedCount": 0
+    },
+    {
+      "provider": "deepseek",
+      "label": "DeepSeek",
+      "envVar": "DEEPSEEK_API_KEY",
+      "configured": false,
+      "status": "skipped_no_key",
+      "discoveredCount": 0,
+      "addedCount": 0
+    },
+    {
+      "provider": "perplexity",
+      "label": "Perplexity Sonar",
+      "envVar": "PERPLEXITY_API_KEY",
+      "configured": false,
+      "status": "skipped_no_key",
+      "discoveredCount": 0,
+      "addedCount": 0
+    },
+    {
+      "provider": "elevenlabs",
+      "label": "ElevenLabs Voice & Music",
+      "envVar": "ELEVENLABS_API_KEY",
+      "configured": false,
+      "status": "skipped_no_key",
+      "discoveredCount": 0,
+      "addedCount": 0
+    },
+    {
+      "provider": "cartesia",
+      "label": "Cartesia Sonic",
+      "envVar": "CARTESIA_API_KEY",
+      "configured": false,
+      "status": "skipped_no_key",
+      "discoveredCount": 0,
+      "addedCount": 0
+    },
+    {
+      "provider": "bytedance",
+      "label": "ByteDance Seedance",
+      "envVar": "BYTEDANCE_SEEDANCE_API_KEY",
+      "configured": false,
+      "status": "skipped_no_key",
+      "discoveredCount": 0,
+      "addedCount": 0
+    },
+    {
+      "provider": "kling",
+      "label": "Kling AI",
+      "envVar": "KLING_API_KEY",
+      "configured": false,
+      "status": "skipped_no_key",
+      "discoveredCount": 0,
+      "addedCount": 0
+    },
+    {
+      "provider": "runway",
+      "label": "Runway Gen",
+      "envVar": "RUNWAY_API_KEY",
+      "configured": false,
+      "status": "skipped_no_key",
+      "discoveredCount": 0,
+      "addedCount": 0
+    },
+    {
+      "provider": "bfl",
+      "label": "Flux Pro (FAL / BFL)",
+      "envVar": "FAL_KEY",
+      "configured": false,
+      "status": "skipped_no_key",
+      "discoveredCount": 0,
+      "addedCount": 0
+    },
+    {
+      "provider": "ideogram",
+      "label": "Ideogram",
+      "envVar": "IDEOGRAM_API_KEY",
+      "configured": false,
+      "status": "skipped_no_key",
+      "discoveredCount": 0,
+      "addedCount": 0
+    },
+    {
+      "provider": "midjourney",
+      "label": "Midjourney",
+      "envVar": "MIDJOURNEY_API_KEY",
+      "configured": false,
+      "status": "skipped_no_key",
+      "discoveredCount": 0,
+      "addedCount": 0
+    },
+    {
+      "provider": "suno",
+      "label": "Suno",
+      "envVar": "SUNO_API_KEY",
+      "configured": false,
+      "status": "skipped_no_key",
+      "discoveredCount": 0,
+      "addedCount": 0
+    },
+    {
+      "provider": "udio",
+      "label": "Udio",
+      "envVar": "UDIO_API_KEY",
+      "configured": false,
+      "status": "skipped_no_key",
+      "discoveredCount": 0,
+      "addedCount": 0
+    },
+    {
+      "provider": "stability",
+      "label": "Stability Audio",
+      "envVar": "STABILITY_API_KEY",
+      "configured": false,
+      "status": "skipped_no_key",
+      "discoveredCount": 0,
+      "addedCount": 0
+    }
+  ]
+}
